@@ -1,4 +1,4 @@
-Upstartinterns  Task 03:  Network-Connected Device
+Upstartinterns – Task 03:  Network-Connected Device
 
 Project Title
 
